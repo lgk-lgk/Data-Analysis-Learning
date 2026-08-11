@@ -14,7 +14,15 @@ Information Management & Big Data
 
 ## Current Projects
 
-1. Investor Interaction Q&A Analysis
+### Investor Interaction Q&A Analysis
+
+Research on extracting investor concerns from listed companies' interaction data.
+
+Methods:
+- Data Cleaning
+- Text Analysis
+- Topic Clustering
+- Machine Learning
 
 ## Learning Goals
 
