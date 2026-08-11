@@ -1,17 +1,21 @@
-# Data Analysis Learning
+# Data Analysis Portfolio
 
-This repository records my learning journey of Python, SQL and data analysis.
+This repository records my learning journey and projects in data analysis.
 
-## Background
+## About Me
 
 Undergraduate student at Tongji University.
 
 Major:
 Information Management & Big Data.
 
-## Goals
+## Current Projects
 
-- Learn Python
-- Learn data analysis tools
-- Build practical projects
-- Prepare for future research
+1. Investor Interaction Q&A Analysis
+
+## Learning Goals
+
+- Python
+- Data Analysis
+- Machine Learning
+- Research Skills
