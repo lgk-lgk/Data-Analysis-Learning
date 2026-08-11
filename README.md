@@ -6,8 +6,11 @@ This repository records my learning journey and projects in data analysis.
 
 Undergraduate student at Tongji University.
 
+School:
+School of Economics and Management
+
 Major:
-Information Management & Big Data.
+Information Management & Big Data
 
 ## Current Projects
 
