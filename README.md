@@ -1,6 +1,3 @@
-# Data-Analysis-Learning
-My learning journey of Python and data analysis.
-
 # Data Analysis Learning
 
 This repository records my learning journey of Python, SQL and data analysis.
