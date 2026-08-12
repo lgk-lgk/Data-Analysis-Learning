@@ -99,9 +99,11 @@ For example, investor Q&A data can be represented as a list of dictionaries, whe
     "question": "未来研发投入如何规划？",
     "answer": "公司将持续增加研发投入"
 }
+```
 
 I also learned that the basic logic of data cleaning can be understood as:
 
+```
 Data
 ↓
 Iterate through records
@@ -111,6 +113,7 @@ Check conditions
 Filter or process data
 ↓
 Obtain cleaned data
+```
 
 This helped me better understand the programming logic behind the data cleaning and analysis tasks in my research project.
 
