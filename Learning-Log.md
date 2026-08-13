@@ -5,9 +5,7 @@
 ## Data Analysis Journey Begins
 
 ### Topic
-
 Jupyter Notebook & Python Environment
-
 
 ### What I learned
 
@@ -15,26 +13,12 @@ Jupyter Notebook & Python Environment
 - Learned the difference between Code Cell and Markdown Cell.
 - Successfully configured Python analysis environment.
 
-
 ### Key concepts
 
 - Jupyter Notebook
 - Kernel
 - Markdown Cell
 - Python package
-
-
-### Practice
-
-Created:
-
-lesson1_python_basics.ipynb
-
-
-### Reflection
-
-Today I built my first data analysis environment.
-The next step is learning Python data structures and connecting them with my research project.
 
 ## 2026-08-12
 
@@ -62,18 +46,6 @@ The next step is learning Python data structures and connecting them with my res
 - Learned how to combine `for` and `if` for basic data filtering.
 - Learned how to define functions using `def`.
 - Learned the purpose of `return` and how functions can encapsulate reusable processing logic.
-
-## Key Concepts
-
-- List
-- Dictionary
-- Tuple
-- Set
-- `if / elif / else`
-- `for`
-- Function
-- `return`
-- DataFrame
 
 ## Practice
 
@@ -114,19 +86,28 @@ Filter or process data
 ↓
 Obtain cleaned data
 ```
-
 This helped me better understand the programming logic behind the data cleaning and analysis tasks in my research project.
 
-## Reflection
+## 2026-08-13
 
-Today I moved from learning how Python stores and organizes data to learning how Python processes data.
+### Python Foundations Completed
 
-The combination of data structures, conditional statements, loops, and functions forms an important foundation for practical data analysis.
+### Lesson 4 — Python Basics
 
-I am beginning to understand the logic behind data-processing code instead of simply relying on AI-generated code.
+### What I Learned
 
-## Next Step
-Continue learning Python fundamentals.
-Start learning Pandas systematically.
-Learn how to use Python to process larger datasets.
-Gradually connect Python programming with practical data analysis projects.
+- Completed Lesson 4 of my Python learning plan.
+- Continued practicing Python fundamentals through coding exercises.
+- Consolidated the core knowledge learned in the previous lessons.
+- Improved my ability to understand a problem and translate it into Python code.
+
+### Key Concepts
+
+- Python data structures
+- Conditional statements
+- Loops
+- Functions
+- Basic problem-solving logic
+
+### Practice
+Completed the exercises for Lesson 4 and successfully finished the planned learning tasks.
