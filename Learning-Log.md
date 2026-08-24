@@ -13,13 +13,6 @@ Jupyter Notebook & Python Environment
 - Learned the difference between Code Cell and Markdown Cell.
 - Successfully configured Python analysis environment.
 
-### Key concepts
-
-- Jupyter Notebook
-- Kernel
-- Markdown Cell
-- Python package
-
 ## 2026-08-12
 
 ## Python Data Structures & Control Flow
@@ -62,7 +55,6 @@ Completed exercises involving:
 ## Connection to My Research
 
 The concepts learned today are directly related to my current research project, "Investor Interaction Q&A Analysis".
-
 For example, investor Q&A data can be represented as a list of dictionaries, where each dictionary represents one record:
 
 ```python
@@ -100,14 +92,6 @@ This helped me better understand the programming logic behind the data cleaning 
 - Continued practicing Python fundamentals through coding exercises.
 - Consolidated the core knowledge learned in the previous lessons.
 - Improved my ability to understand a problem and translate it into Python code.
-
-### Key Concepts
-
-- Python data structures
-- Conditional statements
-- Loops
-- Functions
-- Basic problem-solving logic
 
 ### Practice
 Completed the exercises for Lesson 4 and successfully finished the planned learning tasks.
